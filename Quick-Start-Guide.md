@@ -19,8 +19,8 @@ The Binary file is available in the repository /build/MiniMouse.bin
 
 # MakeFile  Options
 
- * `BOARD_MURATA      = 1`  To Select the Murata Board as Hw Target Platform
- * `RELAY             = 1`  To Activate the Relay FW (set 0 for Sensor Fw )
+ * `BOARD_MURATA      = 1`To Select the Murata Board as Hw Target Platform
+ * `RELAY             = 1`To Activate the Relay FW (set 0 for Sensor Fw )
 * `BOARD_WITH_SENSOR = 0` To Select BezLoc Board
 * `BOARD_L4          = 0` To Select Nucleo Board L4 (not fully tested up to now)
 * `RADIO_SX1276      = 1` To select Radio Sx1276
