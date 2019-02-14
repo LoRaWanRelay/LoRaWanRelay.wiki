@@ -1,7 +1,7 @@
 # Relay software stack
 The relay software project is available on this page :                                                  
 By default the Makefile is configured in Relay Mode for running over a STMicroelectronics Discovery Kit CMWX1ZZABZ.
-![(lorae.ddns.net/Images/R1345557-01.jpg)]
+![](http://lorae.ddns.net/Images/R1345557-01.jpg)
 To compile the source code , you have to install the free gcc-arm-none-eabi package (working both on linux and windows : [https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)).
 
 Compile source code : ` make clean all `
