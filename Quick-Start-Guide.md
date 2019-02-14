@@ -3,15 +3,20 @@ The main file of the  relay fw project is available here  :
 [https://github.com/LoRaWanRelay/LoRaWanRelay/blob/master/UserCode/MainRelay.cpp](https://github.com/LoRaWanRelay/LoRaWanRelay/blob/master/UserCode/MainRelay.cpp)                                                  
 By default the Makefile is configured in Relay Mode for running over a STMicroelectronics Discovery Kit CMWX1ZZABZ.
 ![](http://lorae.ddns.net/Images/R1345557-01.jpg)
+
 To compile the source code , you have to install the free gcc-arm-none-eabi package (working both on linux and windows : [https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)).
 
-Compile source code : ` make clean all `
+To Compile source code : ` make clean all `
 The Binary file is available in the repository /build/MiniMouse.bin 
 # Sensor software stack
-The Sensor Code is also available at the same place.
+The main file of the Sensor code is also available at  :
+[https://github.com/LoRaWanRelay/LoRaWanRelay/blob/master/UserCode/MainRelay.cpp](https://github.com/LoRaWanRelay/LoRaWanRelay/blob/master/UserCode/MainRelay.cpp)  
 To switch from relay code to sensor code you have to select a compilation option in the Makefile (set variable `RELAY to 0`).
-Compile source code : ` make clean all `
+
+To Compile source code : ` make clean all `
+
 The Binary file is available in the repository /build/MiniMouse.bin 
+
 # MakeFile  Options
 
  * `BOARD_MURATA      = 1`  To Select the Murata Board as Hw Target Platform
